@@ -12,7 +12,7 @@ capstone_allowance_vault = "AQz8NW75kyFJDW3hFacodx3HsL7muvkaymV4DbStfSZM"
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
